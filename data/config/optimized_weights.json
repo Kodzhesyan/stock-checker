@@ -1,42 +1,42 @@
 {
   "strategy": "stock_checker_score",
   "symbol": "TSLA",
-  "bestValue": 10.596613189354464,
+  "bestValue": 17.32637413564811,
   "bestParams": {
     "indicatorWeights": {
-      "rsi": 58.10233121756374,
-      "stochastic": 88.3500186178641,
-      "bollinger": 54.50983854499826,
-      "donchian": 87.40684790791205,
-      "williamsR": 90.47164233236595,
-      "fearGreed": 65.5236552677807,
-      "macd": 53.04151203219777,
-      "sma": 55.8197144652516,
-      "ema": 51.43641515741672
+      "rsi": 99.2184271905096,
+      "stochastic": 54.51035315115279,
+      "bollinger": 97.70080070665867,
+      "donchian": 52.132522003410614,
+      "williamsR": 72.83732122712179,
+      "fearGreed": 55.61934512325982,
+      "macd": 59.374658965490646,
+      "sma": 60.55030547791685,
+      "ema": 52.833506150741584
     },
     "patternWeights": {
-      "ascendingTriangle": 85.83443310090338,
-      "bullishFlag": 56.95298475923172,
-      "doubleBottom": 83.30633553659582,
-      "fallingWedge": 87.19829012695135,
-      "islandReversal": 85.6015683480649
+      "ascendingTriangle": 97.20517639460837,
+      "bullishFlag": 65.81195850016773,
+      "doubleBottom": 60.925129794508734,
+      "fallingWedge": 98.75722669897601,
+      "islandReversal": 56.93608101846136
     },
     "thresholds": {
-      "buy": 205,
-      "sell": 231
+      "buy": 191,
+      "sell": 248
     },
     "calibration": {
-      "slope": 0.008518745080899297,
-      "intercept": -1.2051779922477157
+      "slope": 0.01297556745438284,
+      "intercept": -1.7617594809953818
     }
   },
   "nTrials": 50,
   "metrics": {
-    "sharpeRatio": 15.153262269158743,
-    "maxDrawdown": 3.5567996855520327,
-    "winRate": 75,
-    "totalTrades": 8,
+    "sharpeRatio": 24.751963050925873,
+    "maxDrawdown": 0,
+    "winRate": 100,
+    "totalTrades": 7,
     "profitFactor": 0,
-    "return": 0.7433033331037714
+    "return": 1.211487755320263
   }
 }
